@@ -7,8 +7,13 @@ Additions to v1.0
 - Smart menu will be available on the screen
 - up-down-ok buttons will control the smart menu
 
-Firmware v1.1  
-- all errors corrected by using Github Copilot
+Firmware v1.1
+- Fixed compile and runtime problems.
+- Improved buffer and configuration safety.
+- Added bounds checks for APRS packets and TX queue entries.
+- Corrected Wi-Fi connection status reporting.
+- Corrected WireGuard and APRS debug handling.
+- Verified with a successful PlatformIO firmware build.
 
 Firmware v1.0 (available)
 Below functions are optional to use
