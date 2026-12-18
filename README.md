@@ -1,7 +1,7 @@
 # ESP32 APRS All in One 
 
 Firmware v1.2 (on the kitchen)
-Additions to v1.0
+Additions to v1.1
 - Buzzer function will be active 
 - You can select a friend to activate buzzer with he/she's APRS beacon
 - Smart menu will be available on the screen
