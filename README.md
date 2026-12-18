@@ -1,11 +1,14 @@
 # ESP32 APRS All in One 
 
-Firmware v1.1 (on the kitchen)
+Firmware v1.2 (on the kitchen)
 Additions to v1.0
 - Buzzer function will be active 
 - You can select a friend to activate buzzer with he/she's APRS beacon
 - Smart menu will be available on the screen
 - up-down-ok buttons will control the smart menu
+
+Firmware v1.1  
+- all errors corrected by using Github Copilot
 
 Firmware v1.0 (available)
 Below functions are optional to use
