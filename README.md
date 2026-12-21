@@ -7,6 +7,12 @@ Additions to v1.1
 - Smart menu will be available on the screen
 - up-down-ok buttons will control the smart menu
 
+## PCB hardware v1.2
+
+The [APRS AIO v1.2 KiCad source archive](APRS_AIO_v1.2.zip) and [Gerber manufacturing archive](GERBER_APRS_AIO_v1.2.zip) are available for board review and fabrication.
+
+See [APRS AIO v1.2 PCB release notes](docs/APRS_AIO_v1.2_PCB.md) for the supplied board updates and render views.
+
 Firmware v1.1
 - Fixed compile and runtime problems.
 - Improved buffer and configuration safety.
