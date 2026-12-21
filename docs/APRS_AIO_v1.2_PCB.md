@@ -2,7 +2,7 @@
 
 ## Supplied packages
 
-- [APRS_AIO_v1.2.zip](../APRS_AIO_v1.2.zip) - KiCad project source, schematic, PCB layout, bill of materials, and custom symbols/footprints.
+- [Kicad_APRS_AIO_v1.2.zip](../Kicad_APRS_AIO_v1.2.zip) - KiCad project source, schematic, PCB layout, bill of materials, and custom symbols/footprints.
 - [GERBER_APRS_AIO_v1.2.zip](../GERBER_APRS_AIO_v1.2.zip) - Gerber, drill, and fabrication job files.
 
 ## Board updates
