@@ -9,7 +9,7 @@ Additions to v1.1
 
 ## PCB hardware v1.2
 
-The [APRS AIO v1.2 KiCad source archive](APRS_AIO_v1.2.zip) and [Gerber manufacturing archive](GERBER_APRS_AIO_v1.2.zip) are available for board review and fabrication.
+The [APRS AIO v1.2 KiCad source archive](Kicad_APRS_AIO_v1.2.zip) and [Gerber manufacturing archive](GERBER_APRS_AIO_v1.2.zip) are available for board review and fabrication.
 
 See [APRS AIO v1.2 PCB release notes](docs/APRS_AIO_v1.2_PCB.md) for the supplied board updates and render views.
 
