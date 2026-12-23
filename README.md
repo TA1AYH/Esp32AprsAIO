@@ -35,7 +35,8 @@ Kicad design builded by TA1AYH & TA2PLT
 
 73's
 
-![1](https://github.com/TA1AYH/Esp32AprsAIO/assets/5972349/486b29ca-82ea-4ab2-98de-4e9de25e7821)
-![2](https://github.com/TA1AYH/Esp32AprsAIO/assets/5972349/4e80daf0-b42b-486f-a7ff-f1c4fe7bd661)
-![3](https://github.com/TA1AYH/Esp32AprsAIO/assets/5972349/9c2bbc25-b001-4a8e-a9b5-1d0c27acd8a8)
-![3](https://user-images.githubusercontent.com/5972349/231215672-749dba7e-3bdb-455b-af4c-08ce5925c0d0.jpg)
+![1](https://github.com/TA1AYH/Esp32AprsAIO/blob/main/images/3D_Back.png)
+![2](https://github.com/TA1AYH/Esp32AprsAIO/blob/main/images/3D_Front.png)
+![3](https://github.com/TA1AYH/Esp32AprsAIO/blob/main/images/3D_Parts.png)
+![4](https://github.com/TA1AYH/Esp32AprsAIO/blob/main/images/3D_draw.png)
+![5](https://user-images.githubusercontent.com/5972349/231215672-749dba7e-3bdb-455b-af4c-08ce5925c0d0.jpg)
